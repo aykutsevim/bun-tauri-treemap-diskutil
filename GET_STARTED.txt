@@ -1,0 +1,165 @@
+╔════════════════════════════════════════════════════════════════╗
+║         FOLDER TREEMAP VISUALIZER - GET STARTED                ║
+╚════════════════════════════════════════════════════════════════╝
+
+🎉 Your Bun + Tauri + React project is ready!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+QUICK START (3 commands to run the app!)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Install dependencies:
+   bun install
+
+2. Generate icons (choose one):
+   python generate-icons.py           (if Python + Pillow installed)
+   bunx tauri icon your-icon.png      (if you have a 1024x1024 PNG)
+
+3. Run the app:
+   bun run tauri:dev
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+WHAT WAS BUILT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ Complete Tauri + Bun project structure
+✅ React frontend with Material-UI components
+✅ Interactive treemap visualization (Recharts)
+✅ Rust backend for fast file scanning
+✅ Folder selection dialog (native Windows)
+✅ Recursive directory scanning (up to 5 levels deep)
+✅ Size calculations and aggregation
+✅ Drill-down navigation (click to explore)
+✅ Breadcrumb navigation
+✅ Tooltips with file/folder details
+✅ Responsive Material Design UI
+✅ Loading states and error handling
+✅ Build configuration for Windows .exe
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PROJECT STRUCTURE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+src/
+├── App.jsx                    Main React component
+├── components/
+│   └── TreemapChart.jsx      Treemap visualization
+├── main.jsx                  React entry point
+└── index.css                 Global styles
+
+src-tauri/
+├── src/
+│   └── main.rs               Rust backend (file scanning)
+├── Cargo.toml                Rust dependencies
+├── tauri.conf.json           Tauri configuration
+└── icons/                    App icons (needs generation)
+
+Documentation:
+├── QUICKSTART.md             Fast setup guide
+├── SETUP.md                  Detailed instructions
+├── PROJECT_STRUCTURE.md      Architecture details
+└── README.md                 Project overview
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PREREQUISITES (Install if needed)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📦 Bun (JavaScript runtime)
+   Windows: irm bun.sh/install.ps1 | iex
+   Docs: https://bun.sh/
+
+🦀 Rust (for Tauri backend)
+   Windows: winget install Rustlang.Rustup
+   Docs: https://www.rust-lang.org/
+
+🐍 Python + Pillow (optional, for icon generation)
+   pip install Pillow
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+BUILD FOR PRODUCTION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Build Windows executable:
+   bun run tauri:build
+
+Output locations:
+   📁 EXE: src-tauri/target/release/folder-treemap.exe
+   📦 MSI: src-tauri/target/release/bundle/msi/
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+KEY FEATURES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🗂️  Native folder selection dialog
+📊 Interactive treemap visualization
+🔍 Drill-down navigation (click boxes)
+📏 Automatic size formatting (KB, MB, GB, TB)
+🎨 Material Design UI
+⚡ Fast Rust-based scanning
+🔄 Recursive directory traversal
+📱 Responsive layout
+💡 Tooltips with detailed info
+🍞 Breadcrumb navigation
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+USAGE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Launch the app
+2. Click "Select Folder" button
+3. Choose a folder to analyze
+4. View the treemap (larger boxes = larger files)
+5. Click boxes to drill into folders
+6. Use breadcrumbs to navigate back
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CUSTOMIZATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📝 Change scan depth:
+   Edit src-tauri/src/main.rs line 99
+   const MAX_DEPTH: usize = 5;
+
+🎨 Customize colors:
+   Edit src/components/TreemapChart.jsx lines 4-8
+   const COLORS = [ ... ];
+
+🪟 Adjust window size:
+   Edit src-tauri/tauri.conf.json
+   "width": 1200, "height": 800
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+DOCUMENTATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📖 QUICKSTART.md         → Fastest way to get running
+📖 SETUP.md              → Detailed setup instructions
+📖 PROJECT_STRUCTURE.md  → Architecture and code details
+📖 README.md             → Project overview
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+NEXT STEPS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Read QUICKSTART.md for detailed setup
+2. Install prerequisites if needed
+3. Run: bun install
+4. Generate icons (see QUICKSTART.md)
+5. Run: bun run tauri:dev
+6. Start analyzing your folders!
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 You're all set! Check QUICKSTART.md for the next steps.
+
+Built with: Tauri + Rust + React + Bun + Material-UI + Recharts
